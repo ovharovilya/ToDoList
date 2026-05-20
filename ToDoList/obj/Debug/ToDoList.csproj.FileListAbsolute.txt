@@ -1,0 +1,16 @@
+G:\C#\ToDoList\ToDoList\bin\Debug\ToDoList.exe.config
+G:\C#\ToDoList\ToDoList\bin\Debug\ToDoList.exe
+G:\C#\ToDoList\ToDoList\bin\Debug\ToDoList.pdb
+G:\C#\ToDoList\ToDoList\obj\Debug\ToDoList.csproj.AssemblyReference.cache
+G:\C#\ToDoList\ToDoList\obj\Debug\MainWindow.g.cs
+G:\C#\ToDoList\ToDoList\obj\Debug\App.g.cs
+G:\C#\ToDoList\ToDoList\obj\Debug\ToDoList_MarkupCompile.cache
+G:\C#\ToDoList\ToDoList\obj\Debug\ToDoList_MarkupCompile.lref
+G:\C#\ToDoList\ToDoList\obj\Debug\MainWindow.baml
+G:\C#\ToDoList\ToDoList\obj\Debug\ToDoList.g.resources
+G:\C#\ToDoList\ToDoList\obj\Debug\ToDoList.Properties.Resources.resources
+G:\C#\ToDoList\ToDoList\obj\Debug\ToDoList.csproj.GenerateResource.cache
+G:\C#\ToDoList\ToDoList\obj\Debug\ToDoList.csproj.CoreCompileInputs.cache
+G:\C#\ToDoList\ToDoList\obj\Debug\ToDoList.exe
+G:\C#\ToDoList\ToDoList\obj\Debug\ToDoList.pdb
+G:\C#\ToDoList\ToDoList\obj\Debug\ToDoList.exe.config
